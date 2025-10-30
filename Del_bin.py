@@ -5,6 +5,8 @@ import shutil
 from concurrent.futures import ThreadPoolExecutor
 import time
 
+start = time.time()
+
 folder = os.path.dirname(os.path.abspath(__file__))
 files_to_delete = {
     "file1.txt",
@@ -24,7 +26,6 @@ files_to_delete = {
     "file15.txt",
     "file16.txt"}
 
-start = time.time()
 
 def clean_zip(zip_path):
     backup_path = zip_path.replace(".zip", "_backup.zip")
